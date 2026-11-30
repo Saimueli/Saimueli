@@ -1,5 +1,5 @@
 # 💫 My Device:
-Lenovo ThinkPad T14 Gen 1<br>Intel(R) Core(TM) i5-10310U (8) @ 4.40 GHz<br>Intel UHD Graphics @ 1.15 GHz [Integrated]<br>24GB DDR4 Ram
+Intel(R) Core(TM) i5-6500 (4) @ 3.20GHz<br>RX580 8GB VRAM<br>16GB DDR4 RAM<br>Asus Prime H270-Plus
 
 
 # 💻 Tech Stack:
